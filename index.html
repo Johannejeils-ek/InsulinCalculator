@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Insulin Helper</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="8730553.png">
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&display=swap"
+          rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <h1>Insulin Generator pr. gram Kulhydrat</h1>
+</header>
+<section class="container">
+    <form id="input">
+        <label>
+            kulhydrat mængde i Måltid:
+            <input class="carbohydrate" type="number" placeholder="30" required>
+            gram per måltid
+        </label>
+        <br>
+        <br>
+        <label>
+            Gennemsnitligt hurtigvirkende enheder pr. døgn:
+            <input class="hurtig" type="number" placeholder="40" required>
+            mmol/l.
+        </label>
+        <br>
+        <br>
+        <label>
+            Nuværende Blodsukker:
+            <input class="Bloodsugar" type="number" placeholder="7.5" required>
+            mmol/l.
+        </label>
+    </form>
+
+    <br>
+    <button>Beregn Insulin</button>
+</section>
+
+
+<section class="container">
+    <br>
+    <div id="resultTitel">Result:</div>
+    <div id="OutputDiv"></div>
+</section>
+
+<script src="main.js"></script>
+</body>
+</html>
